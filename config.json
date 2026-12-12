@@ -11,7 +11,7 @@
     "estilo": "width: 33%; background-color: #ff9800; color: white; border-radius: 6px; padding: 10px 16px; font-weight: bold; font-size: 18px; box-shadow: 0 10px 16px rgba(255, 152, 0, 0.2); display: inline-flex; align-items: center; justify-content: center; text-decoration: none;"
   },
   "penales2": {
-    "archivo": "TRACAS2027.png",
+    "archivo": "PENALES2.png",
     "filtro_botones": "no",
     "img_barra_azul": "",
     "img_error": "",
